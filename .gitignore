@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.github/
+.idea/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+
+# Hermes / local agent files (optional)
+.hermes/
+*.local

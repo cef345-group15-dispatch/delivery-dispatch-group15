@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="91bbf53a-0241-4729-9a9f-88d8cd72f093" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;NyuysoniNext-X&quot;
+  }
+}</component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="LeelenN.Asheri" />
+                    <option name="lastUsedInstant" value="1796893374" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1796890357" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/cef345-group15-dispatch/delivery-dispatch-group15.git&quot;,
+    &quot;accountId&quot;: &quot;24f81f26-246c-4fda-8b6d-60bda7aba800&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.4947813365427E-10" />
+      <entry key="MS500" value="0.015058539472429813" />
+      <entry key="S2" value="0.935105101356002" />
+      <entry key="S5" value="4.426474924377419" />
+      <entry key="S10" value="11.577568244471287" />
+      <entry key="S30" value="35.80198642319757" />
+      <entry key="S60" value="60.28448464813488" />
+      <entry key="M2" value="94.89412692141767" />
+      <entry key="M5" value="154.48059025179066" />
+      <entry key="M10" value="194.48982670525228" />
+      <entry key="M15" value="213.38778820217385" />
+      <entry key="M30" value="247.65274539541028" />
+      <entry key="H1" value="293.2644184696337" />
+      <entry key="H2" value="339.1751213788336" />
+      <entry key="H4" value="373.1516971638899" />
+      <entry key="D1" value="409.62196975311457" />
+      <entry key="W1" value="416.7787751321553" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000013382406" />
+      <entry key="S5" value="1.0003923352886643" />
+      <entry key="S10" value="1.0345561094724258" />
+      <entry key="S30" value="1.7952660729607466" />
+      <entry key="S60" value="2.776788353604437" />
+      <entry key="M2" value="3.663441262703037" />
+      <entry key="M5" value="4.398746505923512" />
+      <entry key="M10" value="4.690465971485219" />
+      <entry key="M15" value="4.811398024161683" />
+      <entry key="M30" value="5.044176166688532" />
+      <entry key="H1" value="5.33511255409442" />
+      <entry key="H2" value="5.596688457841931" />
+      <entry key="H4" value="5.776226864626674" />
+      <entry key="D1" value="5.959168313791977" />
+      <entry key="W1" value="5.994073516061546" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.181983206419107E-7" />
+      <entry key="MS500" value="0.060709621422389184" />
+      <entry key="S2" value="1.33187117806024" />
+      <entry key="S5" value="5.0930312228950525" />
+      <entry key="S10" value="12.406474469890272" />
+      <entry key="S30" value="37.44436441857834" />
+      <entry key="S60" value="62.93244510756456" />
+      <entry key="M2" value="98.46506861594862" />
+      <entry key="M5" value="158.82887189509233" />
+      <entry key="M10" value="199.15128464628384" />
+      <entry key="M15" value="218.17868786038392" />
+      <entry key="M30" value="252.68551172658957" />
+      <entry key="H1" value="298.59296799186404" />
+      <entry key="H2" value="344.7680805900049" />
+      <entry key="H4" value="378.92589161788794" />
+      <entry key="D1" value="415.5807691232944" />
+      <entry key="W1" value="422.77279509264736" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NGrWtkEJoSDfMjTHItPshLlBcP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "#3 on LeelenN.Asheri",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/Owner/Desktop/delivery-dispatch-group15",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="91bbf53a-0241-4729-9a9f-88d8cd72f093" name="Changes" comment="" />
+      <created>1796884279627</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796884279627</updated>
+      <workItem from="1796884280804" duration="5440000" />
+      <workItem from="1796893247338" duration="979000" />
+      <workItem from="1796923146786" duration="681000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
