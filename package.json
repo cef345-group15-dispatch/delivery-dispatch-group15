@@ -1,0 +1,27 @@
+{
+  "name": "delivery-dispatch-group15",
+  "version": "1.0.0",
+  "description": "Group 15 Delivery Dispatch Project- facilitates and keeps track of deliveries.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cef345-group15-dispatch/delivery-dispatch-group15.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cef345-group15-dispatch/delivery-dispatch-group15/issues"
+  },
+  "homepage": "https://github.com/cef345-group15-dispatch/delivery-dispatch-group15#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

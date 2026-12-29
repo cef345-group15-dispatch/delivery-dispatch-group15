@@ -1,0 +1,8 @@
+### Create
+POST http://localhost:3000/deliveries
+Content-Type: application/json
+
+{"sender_name":"Test Sender","sender_phone":"600000001","recipient_name":"Test Recipient","recipient_phone":"600000002","pickup":"Malingo Junction","dropoff":"Molyko","item_type":"food","payment_type":"COD","zone_id":1}
+
+### List
+GET http://localhost:3000/deliveries
