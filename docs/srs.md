@@ -92,7 +92,7 @@ The system provides a centralized web and mobile-friendly dispatch platform wher
 
 ### UC-03: Track, Complete, or Close an Order & Reconcile Cash
 - **Actor:** Delivery Rider, Dispatcher, Customer
-- **Precondition:** Order status is `Assigned` or `In Transit`.
+- **Precondition:** Order status is `Assigned`, `Picked Up` or `In Transit`.
 - **Main Flow:**
   1. Rider (or dispatcher on the rider's behalf) updates status to `Picked Up` and `In Transit`.
   2. Customer checks progress using the tracking code and shares the 4-digit PIN at drop-off.
