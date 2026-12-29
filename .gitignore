@@ -15,3 +15,4 @@ node_modules/
 # Hermes / local agent files (optional)
 .hermes/
 *.local
+*.db
