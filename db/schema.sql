@@ -15,3 +15,17 @@ CREATE TABLE IF NOT EXISTS riders (
   last_assigned_at TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+CREATE TABLE IF NOT EXISTS deliveries (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  customer_name TEXT NOT NULL,
+  pickup_address TEXT NOT NULL,
+  dropoff_address TEXT NOT NULL,
+  zone_id INTEGER NOT NULL,
+  rider_id INTEGER,
+  status TEXT NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'ASSIGNED', 'PICKED_UP', 'DELIVERED', 'CANCELLED')),
+  assigned_at TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (zone_id) REFERENCES zones(id) ON DELETE RESTRICT,
+  FOREIGN KEY (rider_id) REFERENCES riders(id) ON DELETE SET NULL
+);
